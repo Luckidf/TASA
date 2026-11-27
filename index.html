@@ -21,6 +21,7 @@
     <nav id="nav" class="nav" aria-label="Navigasi utama">
       <a href="#beranda" class="active">Beranda</a>
       <a href="#wisata">Destinasi</a>
+      <a href="#kuliner">Kuliner</a>
       <a href="#tentang">Tentang Kami</a>
       <a href="#kontak">Kontak</a>
       <a href="#kontak" class="btn btn-dark nav-cta">Hubungi Kami</a>
@@ -61,8 +62,26 @@
         </div>
         <label class="search"><span aria-hidden="true">🔍</span><input id="q" type="search" maxlength="40" placeholder="Cari destinasi..." aria-label="Cari destinasi"></label>
       </div>
+      <div class="chips" role="group" aria-label="Filter kategori"><button type="button" class="chipb on" data-cat="Semua" aria-pressed="true">Semua</button><button type="button" class="chipb" data-cat="Alam" aria-pressed="false">Alam</button><button type="button" class="chipb" data-cat="Sejarah" aria-pressed="false">Sejarah</button><button type="button" class="chipb" data-cat="Ruang Publik" aria-pressed="false">Ruang Publik</button><button type="button" class="chipb" data-cat="Religi" aria-pressed="false">Religi</button><button type="button" class="chipb" data-cat="Bahari" aria-pressed="false">Bahari</button><button type="button" class="chipb" data-cat="Kuliner" aria-pressed="false">Kuliner</button></div>
       <div id="grid" class="grid"></div>
       <p id="empty" class="sub empty" hidden>Destinasi tidak ditemukan.</p>
+    </div>
+  </section>
+
+  <section id="kuliner" class="section soft">
+    <div class="wrap">
+      <p class="eyebrow">Kuliner Khas</p>
+      <h2>Cita Rasa <span class="acc">Aceh</span></h2>
+      <p class="sub">Hidangan khas Aceh yang mudah ditemukan di Langsa. Pilih kartu untuk mencari tempatnya di peta.</p>
+      <div class="food"><a class="fcard" href="https://www.google.com/maps/search/?api=1&amp;query=Mie%20Aceh%20Langsa%2C%20Aceh" target="_blank" rel="noopener noreferrer"><span class="fe" aria-hidden="true">🍜</span><h3>Mie Aceh</h3><p>Mi tebal berbumbu rempah yang pedas gurih, tersedia dengan kuah atau goreng.</p><span class="more">Cari di peta ↗</span></a><a class="fcard" href="https://www.google.com/maps/search/?api=1&amp;query=Nasi%20Gurih%20Langsa%2C%20Aceh" target="_blank" rel="noopener noreferrer"><span class="fe" aria-hidden="true">🍚</span><h3>Nasi Gurih</h3><p>Nasi santan harum dengan lauk khas, populer sebagai sarapan pagi.</p><span class="more">Cari di peta ↗</span></a><a class="fcard" href="https://www.google.com/maps/search/?api=1&amp;query=Timphan%20Langsa%2C%20Aceh" target="_blank" rel="noopener noreferrer"><span class="fe" aria-hidden="true">🥮</span><h3>Timphan</h3><p>Kue tradisional dari pisang dan tepung beras yang dibungkus daun pisang.</p><span class="more">Cari di peta ↗</span></a><a class="fcard" href="https://www.google.com/maps/search/?api=1&amp;query=Kopi%20Sanger%20Langsa%2C%20Aceh" target="_blank" rel="noopener noreferrer"><span class="fe" aria-hidden="true">☕</span><h3>Kopi Sanger</h3><p>Kopi susu khas Aceh yang nikmat dinikmati di warung kopi sambil berbincang.</p><span class="more">Cari di peta ↗</span></a></div>
+    </div>
+  </section>
+
+  <section id="rencana" class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Rencana Perjalanan</p>
+      <h2>Satu Hari di <span class="acc">Langsa</span></h2>
+      <ol class="tl"><li><b>08.00</b><div><h3>Hutan Mangrove Kuala Langsa</h3><p>Susuri jalur kayu selagi udara masih sejuk.</p></div></li><li><b>11.30</b><div><h3>Makan siang kuliner Aceh</h3><p>Coba mie Aceh atau nasi gurih.</p></div></li><li><b>15.00</b><div><h3>Taman Bambu Runcing</h3><p>Bersantai dan belajar semangat perjuangan.</p></div></li><li><b>17.30</b><div><h3>Pelabuhan Kuala Langsa</h3><p>Nikmati senja di tepi muara.</p></div></li><li><b>19.30</b><div><h3>Lapangan Merdeka & kopi</h3><p>Tutup hari dengan kopi sanger dan suasana kota.</p></div></li></ol>
     </div>
   </section>
 
@@ -82,7 +101,15 @@
     </div>
   </section>
 
-  <section id="kontak" class="section">
+  <section id="faq" class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Tanya Jawab</p>
+      <h2>Tips <span class="acc">Berkunjung</span></h2>
+      <details><summary>Kapan waktu terbaik berkunjung?</summary><p>Pagi dan sore hari biasanya lebih sejuk dan cocok untuk wisata luar ruangan seperti mangrove dan taman.</p></details><details><summary>Bagaimana adab berpakaian?</summary><p>Aceh menjunjung nilai syariat Islam, jadi kenakan pakaian sopan dan tertutup, terutama di tempat ibadah.</p></details><details><summary>Bagaimana menjaga kelestarian alam?</summary><p>Bawa kembali sampahmu, jangan memetik tanaman, dan ikuti jalur yang disediakan.</p></details><details><summary>Apakah jam buka dan harga tiket tetap?</summary><p>Bisa berubah. Periksa informasi terbaru di lokasi atau lewat Google Maps sebelum berangkat.</p></details>
+    </div>
+  </section>
+
+  <section id="kontak" class="section soft">
     <div class="wrap narrow">
       <p class="eyebrow">Kontak</p>
       <h2>Kirim <span class="acc">Masukan</span></h2>
