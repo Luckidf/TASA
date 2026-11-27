@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="TASA - Wisata Kota Langsa: Taman Bambu Runcing, Hutan Mangrove, Lapangan Merdeka dan lainnya.">
+<title>TASA - Wisata Kota Langsa</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="#beranda" class="brand" aria-label="TASA Beranda">
+      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="17" r="12" fill="#5C7A3A"/><circle cx="15" cy="22" r="7" fill="#7a9a4e"/><circle cx="33" cy="22" r="7" fill="#7a9a4e"/><path d="M24 20 V36 M24 30 L15 40 M24 30 L33 40" stroke="#8a5a33" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M6 44 q9 -5 18 0 t18 0" stroke="#4a8fb5" stroke-width="2.5" fill="none"/></svg>
+      <span><b>TASA</b><small>Explore • Learn • Preserve</small></span>
+    </a>
+    <button id="menuBtn" class="btn-icon" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" class="nav" aria-label="Navigasi utama">
+      <a href="#beranda" class="active">Beranda</a>
+      <a href="#wisata">Destinasi</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+      <a href="#kontak" class="btn btn-dark nav-cta">Hubungi Kami</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="beranda" class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <p class="eyebrow">Wisata Alam &amp; Budaya Aceh</p>
+        <h1>Jelajahi Keindahan Kota <span class="acc">Langsa</span></h1>
+        <p class="lead">Nikmati suasana alam yang asri, belajar tentang sejarah dan ekosistem mangrove, serta rasakan pengalaman wisata yang tak terlupakan.</p>
+        <div class="actions">
+          <a href="#wisata" class="btn btn-dark">Jelajahi Destinasi →</a>
+          <a href="#tentang" class="btn btn-line">Tentang Kami</a>
+        </div>
+      </div>
+      <img class="hero-img" src="img/hero.jpg" alt="Ilustrasi jembatan kayu di hutan mangrove Langsa">
+    </div>
+  </section>
+  <div class="wrap">
+    <ul class="feat">
+      <li><span class="ic">🌳</span><div><b>Alam Asri</b><small>Udara segar &amp; hijau</small></div></li>
+      <li><span class="ic">📷</span><div><b>Spot Foto Menarik</b><small>Abadikan momen terbaik</small></div></li>
+      <li><span class="ic">📖</span><div><b>Edukasi &amp; Sejarah</b><small>Belajar sambil berwisata</small></div></li>
+      <li><span class="ic">🛡️</span><div><b>Ramah Lingkungan</b><small>Jaga alam, jaga masa depan</small></div></li>
+    </ul>
+  </div>
+
+  <section id="wisata" class="section">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <p class="eyebrow">Destinasi Populer</p>
+          <h2>Pesona Wisata <span class="acc">Langsa</span></h2>
+          <p class="sub">Pilih kartu untuk melihat gambaran, sejarah, dan peta lokasi.</p>
+        </div>
+        <label class="search"><span aria-hidden="true">🔍</span><input id="q" type="search" maxlength="40" placeholder="Cari destinasi..." aria-label="Cari destinasi"></label>
+      </div>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="sub empty" hidden>Destinasi tidak ditemukan.</p>
+    </div>
+  </section>
+
+  <section id="tentang" class="section soft">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">Tentang Kami</p>
+        <h2>Panduan Wisata <span class="acc">Digital</span></h2>
+        <p>TASA adalah panduan wisata digital untuk Kota Langsa. Kami mengumpulkan informasi destinasi, sejarah singkat, dan petunjuk lokasi agar perjalananmu lebih mudah dan berkesan.</p>
+        <p>Misi kami: memperkenalkan keindahan alam dan warisan budaya Langsa kepada wisatawan lokal maupun mancanegara.</p>
+      </div>
+      <ul class="stats">
+        <li><strong>4+</strong><span>Destinasi</span></li>
+        <li><strong>100%</strong><span>Gratis</span></li>
+        <li><strong>24/7</strong><span>Akses Informasi</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="kontak" class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Kontak</p>
+      <h2>Kirim <span class="acc">Masukan</span></h2>
+      <p class="sub">Punya saran destinasi? Isi formulir berikut.</p>
+      <form id="form" class="form" novalidate>
+        <label for="nama">Nama</label>
+        <input id="nama" name="nama" type="text" maxlength="60" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" maxlength="100" autocomplete="email" required>
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="4" maxlength="500" required></textarea>
+        <p id="err" class="err" role="alert"></p>
+        <button type="submit" class="btn btn-dark">Kirim</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">© <span id="yr"></span> TASA - Wisata Kota Langsa. <a href="#beranda">Kembali ke atas ↑</a></div></footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dlg-in">
+    <button id="dClose" class="btn-icon close" aria-label="Tutup">✕</button>
+    <img id="dImg" class="dimg" alt="">
+    <h3 id="dTitle"></h3>
+    <p id="dTag" class="chip"></p>
+    <h4>Gambaran</h4><p id="dDesc"></p>
+    <h4>Sejarah &amp; Latar</h4><p id="dHist"></p>
+    <h4>Tips Berkunjung</h4><p id="dTips"></p>
+    <h4>Peta Lokasi</h4>
+    <div class="map" aria-hidden="true"><svg viewBox="0 0 200 100" class="mapsvg"><path d="M0 70 Q50 50 100 65 T200 55 V100 H0Z" class="sea"/><circle cx="100" cy="42" r="7" class="pin"/><circle cx="100" cy="42" r="14" class="ring"/></svg></div>
+    <a id="dMap" class="btn btn-dark full" target="_blank" rel="noopener noreferrer">Buka di Google Maps ↗</a>
+  </div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
